@@ -16,3 +16,8 @@
 - `docker-compose.yml` example files.
 - Klipper configurations.
 - Python, Bash and Batch scripts.
+
+## Technologies I use
+```
+Bash, Python, Docker, Microsoft Windows, Linux, zsh, Klipper, Android and adb, Termux, Ollama and local LLMs, OpenCode, WireGuard, Nextcloud, Pi-hole, Immich
+```
