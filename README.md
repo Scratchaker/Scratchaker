@@ -18,6 +18,20 @@
 - Python, Bash and Batch scripts.
 
 ## Technologies I use
-```
-Bash, Python, Docker, Microsoft Windows, Linux, zsh, Klipper, Android and adb, Termux, Ollama and local LLMs, OpenCode, WireGuard, Nextcloud, Pi-hole, Immich
-```
+
+![Bash](assets/badges/bash.svg)
+![Python](assets/badges/python.svg)
+![Docker](assets/badges/docker.svg)
+![Windows](assets/badges/windows.svg)
+![Linux](assets/badges/linux.svg)
+![zsh](assets/badges/zsh.svg)
+![Klipper](assets/badges/klipper.svg)
+![Ollama and local LLMs](assets/badges/ollama.svg)
+![OpenCode](assets/badges/opencode.svg)
+![WireGuard](assets/badges/wireguard.svg)
+![Nextcloud](assets/badges/nextcloud.svg)
+![Pi-hole](assets/badges/pi-hole.svg)
+![Immich](assets/badges/immich.svg)
+![Android and ADB](assets/badges/android.svg)
+![Termux](assets/badges/termux.svg)
+
