@@ -4,7 +4,7 @@
 
 ---
 ## What I usually work on
-- Home automation and self-hosted services: Custom NAS, Samba, Nextcloud or WireGuard using Docker.
+- Home automation and self-hosted services: WireGuard, Samba, Nextcloud, Pi-hole, Immich, Wake-on-LAN jumpbox or CUPS share using Docker.
 - 3D printing with Klipper (MainsailOS on Raspberry Pi).
 - Small utilities and scripts in Python, Bash and Windows Batch Scripts.
 - Tinkering with Linux distributions and exploring different setups.
